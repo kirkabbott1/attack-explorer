@@ -4880,6 +4880,84 @@
       "description": ""
     },
     {
+      "id": "T1696",
+      "type": "technique",
+      "name": "Anti-Automation Evasion",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1697",
+      "type": "technique",
+      "name": "Steal Application Specific Passwords",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1698",
+      "type": "technique",
+      "name": "Indirect Prompt Injection",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1699",
+      "type": "technique",
+      "name": "Direct Prompt Injection",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1608.007",
+      "type": "technique",
+      "name": "AI Result Poisoning",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1696.001",
+      "type": "technique",
+      "name": "Automate CAPTCHA Completion",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1696.002",
+      "type": "technique",
+      "name": "Avoid CAPTCHA",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1685.007",
+      "type": "technique",
+      "name": "Impair Autonomous Defenses",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "T1700",
+      "type": "technique",
+      "name": "AI-Enabled Exfiltration",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "G0082",
+      "type": "group",
+      "name": "APT38",
+      "aliases": [
+        "APT38",
+        "NICKEL GLADSTONE",
+        "BeagleBoyz",
+        "Bluenoroff",
+        "Stardust Chollima",
+        "Sapphire Sleet",
+        "COPERNICIUM"
+      ],
+      "description": ""
+    },
+    {
       "id": "G0119",
       "type": "group",
       "name": "Indrik Spider",
@@ -4893,39 +4971,21 @@
       "description": ""
     },
     {
-      "id": "G1014",
+      "id": "G0055",
       "type": "group",
-      "name": "LuminousMoth",
+      "name": "NEODYMIUM",
       "aliases": [
-        "LuminousMoth"
+        "NEODYMIUM"
       ],
       "description": ""
     },
     {
-      "id": "G1051",
+      "id": "G1043",
       "type": "group",
-      "name": "Medusa Group",
+      "name": "BlackByte",
       "aliases": [
-        "Medusa Group"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0102",
-      "type": "group",
-      "name": "Wizard Spider",
-      "aliases": [
-        "Wizard Spider",
-        "UNC1878",
-        "TEMP.MixMaster",
-        "Grim Spider",
-        "FIN12",
-        "GOLD BLACKBURN",
-        "ITG23",
-        "Periwinkle Tempest",
-        "DEV-0193",
-        "Pistachio Tempest",
-        "DEV-0237"
+        "BlackByte",
+        "Hecamede"
       ],
       "description": ""
     },
@@ -4942,248 +5002,68 @@
       "description": ""
     },
     {
-      "id": "G0046",
+      "id": "G1008",
       "type": "group",
-      "name": "FIN7",
+      "name": "SideCopy",
       "aliases": [
-        "FIN7",
-        "GOLD NIAGARA",
-        "ITG14",
-        "Carbon Spider",
-        "ELBRUS",
-        "Sangria Tempest"
+        "SideCopy"
       ],
       "description": ""
     },
     {
-      "id": "G1048",
+      "id": "G0093",
       "type": "group",
-      "name": "UNC3886",
+      "name": "GALLIUM",
       "aliases": [
-        "UNC3886"
+        "GALLIUM",
+        "Granite Typhoon"
       ],
       "description": ""
     },
     {
-      "id": "G1047",
+      "id": "G0025",
       "type": "group",
-      "name": "Velvet Ant",
+      "name": "APT17",
       "aliases": [
-        "Velvet Ant"
+        "APT17",
+        "Deputy Dog"
       ],
       "description": ""
     },
     {
-      "id": "G0090",
+      "id": "G0022",
       "type": "group",
-      "name": "WIRTE",
+      "name": "APT3",
       "aliases": [
-        "WIRTE",
-        "Ashen Lepus"
+        "APT3",
+        "Gothic Panda",
+        "Pirpi",
+        "UPS Team",
+        "Buckeye",
+        "Threat Group-0110",
+        "TG-0110"
       ],
       "description": ""
     },
     {
-      "id": "G1033",
+      "id": "G1020",
       "type": "group",
-      "name": "Star Blizzard",
+      "name": "Mustard Tempest",
       "aliases": [
-        "Star Blizzard",
-        "SEABORGIUM",
-        "Callisto Group",
-        "TA446",
-        "COLDRIVER"
+        "Mustard Tempest",
+        "DEV-0206",
+        "TA569",
+        "GOLD PRELUDE",
+        "UNC1543"
       ],
       "description": ""
     },
     {
-      "id": "G0035",
+      "id": "G0036",
       "type": "group",
-      "name": "Dragonfly",
+      "name": "GCMAN",
       "aliases": [
-        "Dragonfly",
-        "TEMP.Isotope",
-        "DYMALLOY",
-        "Berserk Bear",
-        "TG-4192",
-        "Crouching Yeti",
-        "IRON LIBERTY",
-        "Energetic Bear",
-        "Ghost Blizzard",
-        "BROMINE"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0099",
-      "type": "group",
-      "name": "APT-C-36",
-      "aliases": [
-        "APT-C-36",
-        "Blind Eagle",
-        "TAG-144",
-        "AguilaCiega",
-        "APT-Q-98"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0049",
-      "type": "group",
-      "name": "OilRig",
-      "aliases": [
-        "OilRig",
-        "COBALT GYPSY",
-        "IRN2",
-        "APT34",
-        "Helix Kitten",
-        "Evasive Serpens",
-        "Hazel Sandstorm",
-        "EUROPIUM",
-        "ITG13",
-        "Earth Simnavaz",
-        "Crambus",
-        "TA452"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0020",
-      "type": "group",
-      "name": "Equation",
-      "aliases": [
-        "Equation"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0117",
-      "type": "group",
-      "name": "Fox Kitten",
-      "aliases": [
-        "Fox Kitten",
-        "UNC757",
-        "Parisite",
-        "Pioneer Kitten",
-        "RUBIDIUM",
-        "Lemon Sandstorm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0032",
-      "type": "group",
-      "name": "Lazarus Group",
-      "aliases": [
-        "Lazarus Group",
-        "Labyrinth Chollima",
-        "HIDDEN COBRA",
-        "Guardians of Peace",
-        "ZINC",
-        "NICKEL ACADEMY",
-        "Diamond Sleet"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0143",
-      "type": "group",
-      "name": "Aquatic Panda",
-      "aliases": [
-        "Aquatic Panda"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1034",
-      "type": "group",
-      "name": "Daggerfly",
-      "aliases": [
-        "Daggerfly",
-        "Evasive Panda",
-        "BRONZE HIGHLAND"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0139",
-      "type": "group",
-      "name": "TeamTNT",
-      "aliases": [
-        "TeamTNT"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0092",
-      "type": "group",
-      "name": "TA505",
-      "aliases": [
-        "TA505",
-        "Hive0065",
-        "Spandex Tempest",
-        "CHIMBORAZO"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0100",
-      "type": "group",
-      "name": "Inception",
-      "aliases": [
-        "Inception",
-        "Inception Framework",
-        "Cloud Atlas"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0018",
-      "type": "group",
-      "name": "admin@338",
-      "aliases": [
-        "admin@338"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0098",
-      "type": "group",
-      "name": "BlackTech",
-      "aliases": [
-        "BlackTech",
-        "Palmerworm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1044",
-      "type": "group",
-      "name": "APT42",
-      "aliases": [
-        "APT42"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1026",
-      "type": "group",
-      "name": "Malteiro",
-      "aliases": [
-        "Malteiro"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1006",
-      "type": "group",
-      "name": "Earth Lusca",
-      "aliases": [
-        "Earth Lusca",
-        "TAG-22",
-        "Charcoal Typhoon",
-        "CHROMIUM",
-        "ControlX"
+        "GCMAN"
       ],
       "description": ""
     },
@@ -5206,11 +5086,307 @@
       "description": ""
     },
     {
-      "id": "G1040",
+      "id": "G1011",
       "type": "group",
-      "name": "Play",
+      "name": "EXOTIC LILY",
       "aliases": [
-        "Play"
+        "EXOTIC LILY"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1037",
+      "type": "group",
+      "name": "TA577",
+      "aliases": [
+        "TA577"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1049",
+      "type": "group",
+      "name": "AppleJeus",
+      "aliases": [
+        "AppleJeus",
+        "Gleaming Pisces",
+        "Citrine Sleet",
+        "UNC1720",
+        "UNC4736"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0018",
+      "type": "group",
+      "name": "admin@338",
+      "aliases": [
+        "admin@338"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1017",
+      "type": "group",
+      "name": "Volt Typhoon",
+      "aliases": [
+        "Volt Typhoon",
+        "BRONZE SILHOUETTE",
+        "Vanguard Panda",
+        "DEV-0391",
+        "UNC3236",
+        "Voltzite",
+        "Insidious Taurus",
+        "DazedToad"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0040",
+      "type": "group",
+      "name": "Patchwork",
+      "aliases": [
+        "Patchwork",
+        "Hangover Group",
+        "Dropping Elephant",
+        "Chinastrats",
+        "MONSOON",
+        "Operation Hangover"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0096",
+      "type": "group",
+      "name": "APT41",
+      "aliases": [
+        "APT41",
+        "Wicked Panda",
+        "Brass Typhoon",
+        "BARIUM"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1045",
+      "type": "group",
+      "name": "Salt Typhoon",
+      "aliases": [
+        "Salt Typhoon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0035",
+      "type": "group",
+      "name": "Dragonfly",
+      "aliases": [
+        "Dragonfly",
+        "TEMP.Isotope",
+        "DYMALLOY",
+        "Berserk Bear",
+        "TG-4192",
+        "Crouching Yeti",
+        "IRON LIBERTY",
+        "Energetic Bear",
+        "Ghost Blizzard",
+        "BROMINE"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0120",
+      "type": "group",
+      "name": "Evilnum",
+      "aliases": [
+        "Evilnum"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0078",
+      "type": "group",
+      "name": "Gorgon Group",
+      "aliases": [
+        "Gorgon Group"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0045",
+      "type": "group",
+      "name": "menuPass",
+      "aliases": [
+        "menuPass",
+        "Cicada",
+        "POTASSIUM",
+        "Stone Panda",
+        "APT10",
+        "Red Apollo",
+        "CVNX",
+        "HOGFISH",
+        "BRONZE RIVERSIDE"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0050",
+      "type": "group",
+      "name": "APT32",
+      "aliases": [
+        "APT32",
+        "SeaLotus",
+        "OceanLotus",
+        "APT-C-00",
+        "Canvas Cyclone",
+        "BISMUTH"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0125",
+      "type": "group",
+      "name": "HAFNIUM",
+      "aliases": [
+        "HAFNIUM",
+        "Operation Exchange Marauder",
+        "Silk Typhoon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0069",
+      "type": "group",
+      "name": "MuddyWater",
+      "aliases": [
+        "MuddyWater",
+        "Earth Vetala",
+        "MERCURY",
+        "Static Kitten",
+        "Seedworm",
+        "TEMP.Zagros",
+        "Mango Sandstorm",
+        "TA450",
+        "MuddyKrill"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0041",
+      "type": "group",
+      "name": "Strider",
+      "aliases": [
+        "Strider",
+        "ProjectSauron"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0019",
+      "type": "group",
+      "name": "Naikon",
+      "aliases": [
+        "Naikon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0037",
+      "type": "group",
+      "name": "FIN6",
+      "aliases": [
+        "FIN6",
+        "Magecart Group 6",
+        "ITG08",
+        "Skeleton Spider",
+        "TAAL",
+        "Camouflage Tempest"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1042",
+      "type": "group",
+      "name": "RedEcho",
+      "aliases": [
+        "RedEcho"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0047",
+      "type": "group",
+      "name": "Gamaredon Group",
+      "aliases": [
+        "Gamaredon Group",
+        "IRON TILDEN",
+        "Primitive Bear",
+        "ACTINIUM",
+        "Armageddon",
+        "Shuckworm",
+        "DEV-0157",
+        "Aqua Blizzard",
+        "NastyShrew"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0002",
+      "type": "group",
+      "name": "Moafee",
+      "aliases": [
+        "Moafee"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0084",
+      "type": "group",
+      "name": "Gallmaker",
+      "aliases": [
+        "Gallmaker"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1046",
+      "type": "group",
+      "name": "Storm-1811",
+      "aliases": [
+        "Storm-1811"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0077",
+      "type": "group",
+      "name": "Leafminer",
+      "aliases": [
+        "Leafminer",
+        "Raspite"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0139",
+      "type": "group",
+      "name": "TeamTNT",
+      "aliases": [
+        "TeamTNT"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0046",
+      "type": "group",
+      "name": "FIN7",
+      "aliases": [
+        "FIN7",
+        "GOLD NIAGARA",
+        "ITG14",
+        "Carbon Spider",
+        "ELBRUS",
+        "Sangria Tempest"
       ],
       "description": ""
     },
@@ -5234,263 +5410,25 @@
       "description": ""
     },
     {
-      "id": "G1037",
+      "id": "G0095",
       "type": "group",
-      "name": "TA577",
+      "name": "Machete",
       "aliases": [
-        "TA577"
+        "Machete",
+        "APT-C-43",
+        "El Machete"
       ],
       "description": ""
     },
     {
-      "id": "G0010",
+      "id": "G0026",
       "type": "group",
-      "name": "Turla",
+      "name": "APT18",
       "aliases": [
-        "Turla",
-        "IRON HUNTER",
-        "Group 88",
-        "Waterbug",
-        "WhiteBear",
-        "Snake",
-        "Krypton",
-        "Venomous Bear",
-        "Secret Blizzard",
-        "BELUGASTURGEON"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0039",
-      "type": "group",
-      "name": "Suckfly",
-      "aliases": [
-        "Suckfly"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1003",
-      "type": "group",
-      "name": "Ember Bear",
-      "aliases": [
-        "Ember Bear",
-        "UNC2589",
-        "Bleeding Bear",
-        "DEV-0586",
-        "Cadet Blizzard",
-        "Frozenvista",
-        "UAC-0056"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0037",
-      "type": "group",
-      "name": "FIN6",
-      "aliases": [
-        "FIN6",
-        "Magecart Group 6",
-        "ITG08",
-        "Skeleton Spider",
-        "TAAL",
-        "Camouflage Tempest"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0091",
-      "type": "group",
-      "name": "Silence",
-      "aliases": [
-        "Silence",
-        "Whisper Spider"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0040",
-      "type": "group",
-      "name": "Patchwork",
-      "aliases": [
-        "Patchwork",
-        "Hangover Group",
-        "Dropping Elephant",
-        "Chinastrats",
-        "MONSOON",
-        "Operation Hangover"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0007",
-      "type": "group",
-      "name": "APT28",
-      "aliases": [
-        "APT28",
-        "IRON TWILIGHT",
-        "SNAKEMACKEREL",
-        "Swallowtail",
-        "Group 74",
-        "Sednit",
-        "Sofacy",
-        "Pawn Storm",
-        "Fancy Bear",
-        "STRONTIUM",
-        "Tsar Team",
-        "Threat Group-4127",
-        "TG-4127",
-        "Forest Blizzard",
-        "FROZENLAKE",
-        "GruesomeLarch"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1007",
-      "type": "group",
-      "name": "Aoqin Dragon",
-      "aliases": [
-        "Aoqin Dragon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1021",
-      "type": "group",
-      "name": "Cinnamon Tempest",
-      "aliases": [
-        "Cinnamon Tempest",
-        "DEV-0401",
-        "Emperor Dragonfly",
-        "BRONZE STARLIGHT"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1001",
-      "type": "group",
-      "name": "HEXANE",
-      "aliases": [
-        "HEXANE",
-        "Lyceum",
-        "Siamesekitten",
-        "Spirlin"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0012",
-      "type": "group",
-      "name": "Darkhotel",
-      "aliases": [
-        "Darkhotel",
-        "DUBNIUM",
-        "Zigzag Hail"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0004",
-      "type": "group",
-      "name": "Ke3chang",
-      "aliases": [
-        "Ke3chang",
-        "APT15",
-        "Mirage",
-        "Vixen Panda",
-        "GREF",
-        "Playful Dragon",
-        "RoyalAPT",
-        "NICKEL",
-        "Nylon Typhoon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1017",
-      "type": "group",
-      "name": "Volt Typhoon",
-      "aliases": [
-        "Volt Typhoon",
-        "BRONZE SILHOUETTE",
-        "Vanguard Panda",
-        "DEV-0391",
-        "UNC3236",
-        "Voltzite",
-        "Insidious Taurus",
-        "DazedToad"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0077",
-      "type": "group",
-      "name": "Leafminer",
-      "aliases": [
-        "Leafminer",
-        "Raspite"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0059",
-      "type": "group",
-      "name": "Magic Hound",
-      "aliases": [
-        "Magic Hound",
-        "TA453",
-        "COBALT ILLUSION",
-        "Charming Kitten",
-        "ITG18",
-        "Phosphorus",
-        "Newscaster",
-        "APT35",
-        "Mint Sandstorm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0016",
-      "type": "group",
-      "name": "APT29",
-      "aliases": [
-        "APT29",
-        "IRON RITUAL",
-        "IRON HEMLOCK",
-        "NobleBaron",
-        "Dark Halo",
-        "NOBELIUM",
-        "UNC2452",
-        "YTTRIUM",
-        "The Dukes",
-        "Cozy Bear",
-        "CozyDuke",
-        "SolarStorm",
-        "Blue Kitsune",
-        "UNC3524",
-        "Midnight Blizzard"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1011",
-      "type": "group",
-      "name": "EXOTIC LILY",
-      "aliases": [
-        "EXOTIC LILY"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0080",
-      "type": "group",
-      "name": "Cobalt Group",
-      "aliases": [
-        "Cobalt Group",
-        "GOLD KINGSWOOD",
-        "Cobalt Gang",
-        "Cobalt Spider"
+        "APT18",
+        "TG-0416",
+        "Dynamite Panda",
+        "Threat Group-0416"
       ],
       "description": ""
     },
@@ -5507,180 +5445,26 @@
       "description": ""
     },
     {
-      "id": "G0125",
+      "id": "G1012",
       "type": "group",
-      "name": "HAFNIUM",
+      "name": "CURIUM",
       "aliases": [
-        "HAFNIUM",
-        "Operation Exchange Marauder",
-        "Silk Typhoon"
+        "CURIUM",
+        "Crimson Sandstorm",
+        "TA456",
+        "Tortoise Shell",
+        "Yellow Liderc"
       ],
       "description": ""
     },
     {
-      "id": "G0087",
+      "id": "G0121",
       "type": "group",
-      "name": "APT39",
+      "name": "Sidewinder",
       "aliases": [
-        "APT39",
-        "ITG07",
-        "Chafer",
-        "Remix Kitten"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0069",
-      "type": "group",
-      "name": "MuddyWater",
-      "aliases": [
-        "MuddyWater",
-        "Earth Vetala",
-        "MERCURY",
-        "Static Kitten",
-        "Seedworm",
-        "TEMP.Zagros",
-        "Mango Sandstorm",
-        "TA450",
-        "MuddyKrill"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0082",
-      "type": "group",
-      "name": "APT38",
-      "aliases": [
-        "APT38",
-        "NICKEL GLADSTONE",
-        "BeagleBoyz",
-        "Bluenoroff",
-        "Stardust Chollima",
-        "Sapphire Sleet",
-        "COPERNICIUM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0134",
-      "type": "group",
-      "name": "Transparent Tribe",
-      "aliases": [
-        "Transparent Tribe",
-        "COPPER FIELDSTONE",
-        "APT36",
-        "Mythic Leopard",
-        "ProjectM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0050",
-      "type": "group",
-      "name": "APT32",
-      "aliases": [
-        "APT32",
-        "SeaLotus",
-        "OceanLotus",
-        "APT-C-00",
-        "Canvas Cyclone",
-        "BISMUTH"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0060",
-      "type": "group",
-      "name": "BRONZE BUTLER",
-      "aliases": [
-        "BRONZE BUTLER",
-        "REDBALDKNIGHT",
-        "Tick"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1005",
-      "type": "group",
-      "name": "POLONIUM",
-      "aliases": [
-        "POLONIUM",
-        "Plaid Rain"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1023",
-      "type": "group",
-      "name": "APT5",
-      "aliases": [
-        "APT5",
-        "Mulberry Typhoon",
-        "MANGANESE",
-        "BRONZE FLEETWOOD",
-        "Keyhole Panda",
-        "UNC2630"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0135",
-      "type": "group",
-      "name": "BackdoorDiplomacy",
-      "aliases": [
-        "BackdoorDiplomacy"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0065",
-      "type": "group",
-      "name": "Leviathan",
-      "aliases": [
-        "Leviathan",
-        "MUDCARP",
-        "Kryptonite Panda",
-        "Gadolinium",
-        "BRONZE MOHAWK",
-        "TEMP.Jumper",
-        "APT40",
-        "TEMP.Periscope",
-        "Gingham Typhoon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1046",
-      "type": "group",
-      "name": "Storm-1811",
-      "aliases": [
-        "Storm-1811"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0130",
-      "type": "group",
-      "name": "Ajax Security Team",
-      "aliases": [
-        "Ajax Security Team",
-        "Operation Woolen-Goldfish",
-        "AjaxTM",
-        "Rocket Kitten",
-        "Flying Kitten",
-        "Operation Saffron Rose"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1024",
-      "type": "group",
-      "name": "Akira",
-      "aliases": [
-        "Akira",
-        "GOLD SAHARA",
-        "PUNK SPIDER",
-        "Howling Scorpius"
+        "Sidewinder",
+        "T-APT-04",
+        "Rattlesnake"
       ],
       "description": ""
     },
@@ -5709,22 +5493,71 @@
       "description": ""
     },
     {
-      "id": "G1004",
+      "id": "G0128",
       "type": "group",
-      "name": "LAPSUS$",
+      "name": "ZIRCONIUM",
       "aliases": [
-        "LAPSUS$",
-        "DEV-0537",
-        "Strawberry Tempest"
+        "ZIRCONIUM",
+        "APT31",
+        "Violet Typhoon"
       ],
       "description": ""
     },
     {
-      "id": "G0114",
+      "id": "G0106",
       "type": "group",
-      "name": "Chimera",
+      "name": "Rocke",
       "aliases": [
-        "Chimera"
+        "Rocke"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1015",
+      "type": "group",
+      "name": "Scattered Spider",
+      "aliases": [
+        "Scattered Spider",
+        "Roasted 0ktapus",
+        "Octo Tempest",
+        "Storm-0875",
+        "UNC3944"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0087",
+      "type": "group",
+      "name": "APT39",
+      "aliases": [
+        "APT39",
+        "ITG07",
+        "Chafer",
+        "Remix Kitten"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1048",
+      "type": "group",
+      "name": "UNC3886",
+      "aliases": [
+        "UNC3886"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1052",
+      "type": "group",
+      "name": "Contagious Interview",
+      "aliases": [
+        "Contagious Interview",
+        "DeceptiveDevelopment",
+        "Gwisin Gang",
+        "Tenacious Pungsan",
+        "DEV#POPPER",
+        "PurpleBravo",
+        "TAG-121"
       ],
       "description": ""
     },
@@ -5738,143 +5571,14 @@
       "description": ""
     },
     {
-      "id": "G1022",
+      "id": "G1024",
       "type": "group",
-      "name": "ToddyCat",
+      "name": "Akira",
       "aliases": [
-        "ToddyCat"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1002",
-      "type": "group",
-      "name": "BITTER",
-      "aliases": [
-        "BITTER",
-        "T-APT-17"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0048",
-      "type": "group",
-      "name": "RTM",
-      "aliases": [
-        "RTM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0045",
-      "type": "group",
-      "name": "menuPass",
-      "aliases": [
-        "menuPass",
-        "Cicada",
-        "POTASSIUM",
-        "Stone Panda",
-        "APT10",
-        "Red Apollo",
-        "CVNX",
-        "HOGFISH",
-        "BRONZE RIVERSIDE"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1053",
-      "type": "group",
-      "name": "Storm-0501",
-      "aliases": [
-        "Storm-0501"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0081",
-      "type": "group",
-      "name": "Tropic Trooper",
-      "aliases": [
-        "Tropic Trooper",
-        "Pirate Panda",
-        "KeyBoy"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1020",
-      "type": "group",
-      "name": "Mustard Tempest",
-      "aliases": [
-        "Mustard Tempest",
-        "DEV-0206",
-        "TA569",
-        "GOLD PRELUDE",
-        "UNC1543"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0073",
-      "type": "group",
-      "name": "APT19",
-      "aliases": [
-        "APT19",
-        "Codoso",
-        "C0d0so0",
-        "Codoso Team",
-        "Sunshop Group"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1009",
-      "type": "group",
-      "name": "Moses Staff",
-      "aliases": [
-        "Moses Staff",
-        "DEV-0500",
-        "Marigold Sandstorm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0021",
-      "type": "group",
-      "name": "Molerats",
-      "aliases": [
-        "Molerats",
-        "Operation Molerats",
-        "Gaza Cybergang"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0038",
-      "type": "group",
-      "name": "Stealth Falcon",
-      "aliases": [
-        "Stealth Falcon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1054",
-      "type": "group",
-      "name": "MirrorFace",
-      "aliases": [
-        "MirrorFace",
-        "Earth Kasha"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0105",
-      "type": "group",
-      "name": "DarkVishnya",
-      "aliases": [
-        "DarkVishnya"
+        "Akira",
+        "GOLD SAHARA",
+        "PUNK SPIDER",
+        "Howling Scorpius"
       ],
       "description": ""
     },
@@ -5890,6 +5594,1110 @@
         "Group123",
         "TEMP.Reaper",
         "Ricochet Chollima"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1009",
+      "type": "group",
+      "name": "Moses Staff",
+      "aliases": [
+        "Moses Staff",
+        "DEV-0500",
+        "Marigold Sandstorm"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0049",
+      "type": "group",
+      "name": "OilRig",
+      "aliases": [
+        "OilRig",
+        "COBALT GYPSY",
+        "IRN2",
+        "APT34",
+        "Helix Kitten",
+        "Evasive Serpens",
+        "Hazel Sandstorm",
+        "EUROPIUM",
+        "ITG13",
+        "Earth Simnavaz",
+        "Crambus",
+        "TA452"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0124",
+      "type": "group",
+      "name": "Windigo",
+      "aliases": [
+        "Windigo"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0126",
+      "type": "group",
+      "name": "Higaisa",
+      "aliases": [
+        "Higaisa"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0008",
+      "type": "group",
+      "name": "Carbanak",
+      "aliases": [
+        "Carbanak",
+        "Anunak"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0081",
+      "type": "group",
+      "name": "Tropic Trooper",
+      "aliases": [
+        "Tropic Trooper",
+        "Pirate Panda",
+        "KeyBoy"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0071",
+      "type": "group",
+      "name": "Orangeworm",
+      "aliases": [
+        "Orangeworm"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1041",
+      "type": "group",
+      "name": "Sea Turtle",
+      "aliases": [
+        "Sea Turtle",
+        "Teal Kurma",
+        "Marbled Dust",
+        "Cosmic Wolf",
+        "SILICON"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0039",
+      "type": "group",
+      "name": "Suckfly",
+      "aliases": [
+        "Suckfly"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0024",
+      "type": "group",
+      "name": "Putter Panda",
+      "aliases": [
+        "Putter Panda",
+        "APT2",
+        "MSUpdater"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1005",
+      "type": "group",
+      "name": "POLONIUM",
+      "aliases": [
+        "POLONIUM",
+        "Plaid Rain"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0062",
+      "type": "group",
+      "name": "TA459",
+      "aliases": [
+        "TA459"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0143",
+      "type": "group",
+      "name": "Aquatic Panda",
+      "aliases": [
+        "Aquatic Panda"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1007",
+      "type": "group",
+      "name": "Aoqin Dragon",
+      "aliases": [
+        "Aoqin Dragon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0137",
+      "type": "group",
+      "name": "Ferocious Kitten",
+      "aliases": [
+        "Ferocious Kitten"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0089",
+      "type": "group",
+      "name": "The White Company",
+      "aliases": [
+        "The White Company"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0004",
+      "type": "group",
+      "name": "Ke3chang",
+      "aliases": [
+        "Ke3chang",
+        "APT15",
+        "Mirage",
+        "Vixen Panda",
+        "GREF",
+        "Playful Dragon",
+        "RoyalAPT",
+        "NICKEL",
+        "Nylon Typhoon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1031",
+      "type": "group",
+      "name": "Saint Bear",
+      "aliases": [
+        "Saint Bear",
+        "Storm-0587",
+        "TA471",
+        "UAC-0056",
+        "Lorec53"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0006",
+      "type": "group",
+      "name": "APT1",
+      "aliases": [
+        "APT1",
+        "Comment Crew",
+        "Comment Group",
+        "Comment Panda"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0079",
+      "type": "group",
+      "name": "DarkHydrus",
+      "aliases": [
+        "DarkHydrus"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0142",
+      "type": "group",
+      "name": "Confucius",
+      "aliases": [
+        "Confucius",
+        "Confucius APT"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0098",
+      "type": "group",
+      "name": "BlackTech",
+      "aliases": [
+        "BlackTech",
+        "Palmerworm"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0065",
+      "type": "group",
+      "name": "Leviathan",
+      "aliases": [
+        "Leviathan",
+        "MUDCARP",
+        "Kryptonite Panda",
+        "Gadolinium",
+        "BRONZE MOHAWK",
+        "TEMP.Jumper",
+        "APT40",
+        "TEMP.Periscope",
+        "Gingham Typhoon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1019",
+      "type": "group",
+      "name": "MoustachedBouncer",
+      "aliases": [
+        "MoustachedBouncer"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0043",
+      "type": "group",
+      "name": "Group5",
+      "aliases": [
+        "Group5"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0108",
+      "type": "group",
+      "name": "Blue Mockingbird",
+      "aliases": [
+        "Blue Mockingbird"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1035",
+      "type": "group",
+      "name": "Winter Vivern",
+      "aliases": [
+        "Winter Vivern",
+        "TA473",
+        "UAC-0114"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0083",
+      "type": "group",
+      "name": "SilverTerrier",
+      "aliases": [
+        "SilverTerrier"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0010",
+      "type": "group",
+      "name": "Turla",
+      "aliases": [
+        "Turla",
+        "IRON HUNTER",
+        "Group 88",
+        "Waterbug",
+        "WhiteBear",
+        "Snake",
+        "Krypton",
+        "Venomous Bear",
+        "Secret Blizzard",
+        "BELUGASTURGEON"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1053",
+      "type": "group",
+      "name": "Storm-0501",
+      "aliases": [
+        "Storm-0501"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0033",
+      "type": "group",
+      "name": "Poseidon Group",
+      "aliases": [
+        "Poseidon Group"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0092",
+      "type": "group",
+      "name": "TA505",
+      "aliases": [
+        "TA505",
+        "Hive0065",
+        "Spandex Tempest",
+        "CHIMBORAZO"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1002",
+      "type": "group",
+      "name": "BITTER",
+      "aliases": [
+        "BITTER",
+        "T-APT-17"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0105",
+      "type": "group",
+      "name": "DarkVishnya",
+      "aliases": [
+        "DarkVishnya"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1039",
+      "type": "group",
+      "name": "RedCurl",
+      "aliases": [
+        "RedCurl"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1028",
+      "type": "group",
+      "name": "APT-C-23",
+      "aliases": [
+        "APT-C-23",
+        "Mantis",
+        "Arid Viper",
+        "Desert Falcon",
+        "TAG-63",
+        "Grey Karkadann",
+        "Big Bang APT",
+        "Two-tailed Scorpion"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0053",
+      "type": "group",
+      "name": "FIN5",
+      "aliases": [
+        "FIN5"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0103",
+      "type": "group",
+      "name": "Mofang",
+      "aliases": [
+        "Mofang"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0030",
+      "type": "group",
+      "name": "Lotus Blossom",
+      "aliases": [
+        "Lotus Blossom",
+        "DRAGONFISH",
+        "Spring Dragon",
+        "RADIUM",
+        "Raspberry Typhoon",
+        "Bilbug",
+        "Thrip"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0038",
+      "type": "group",
+      "name": "Stealth Falcon",
+      "aliases": [
+        "Stealth Falcon"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0016",
+      "type": "group",
+      "name": "APT29",
+      "aliases": [
+        "APT29",
+        "IRON RITUAL",
+        "IRON HEMLOCK",
+        "NobleBaron",
+        "Dark Halo",
+        "NOBELIUM",
+        "UNC2452",
+        "YTTRIUM",
+        "The Dukes",
+        "Cozy Bear",
+        "CozyDuke",
+        "SolarStorm",
+        "Blue Kitsune",
+        "UNC3524",
+        "Midnight Blizzard"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0070",
+      "type": "group",
+      "name": "Dark Caracal",
+      "aliases": [
+        "Dark Caracal"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1021",
+      "type": "group",
+      "name": "Cinnamon Tempest",
+      "aliases": [
+        "Cinnamon Tempest",
+        "DEV-0401",
+        "Emperor Dragonfly",
+        "BRONZE STARLIGHT"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0114",
+      "type": "group",
+      "name": "Chimera",
+      "aliases": [
+        "Chimera"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1054",
+      "type": "group",
+      "name": "MirrorFace",
+      "aliases": [
+        "MirrorFace",
+        "Earth Kasha"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0003",
+      "type": "group",
+      "name": "Cleaver",
+      "aliases": [
+        "Cleaver",
+        "Threat Group 2889",
+        "TG-2889"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0122",
+      "type": "group",
+      "name": "Silent Librarian",
+      "aliases": [
+        "Silent Librarian",
+        "TA407",
+        "COBALT DICKENS"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1051",
+      "type": "group",
+      "name": "Medusa Group",
+      "aliases": [
+        "Medusa Group"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0060",
+      "type": "group",
+      "name": "BRONZE BUTLER",
+      "aliases": [
+        "BRONZE BUTLER",
+        "REDBALDKNIGHT",
+        "Tick"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0127",
+      "type": "group",
+      "name": "TA551",
+      "aliases": [
+        "TA551",
+        "GOLD CABIN",
+        "Shathak"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0088",
+      "type": "group",
+      "name": "TEMP.Veles",
+      "aliases": [
+        "TEMP.Veles",
+        "XENOTIME"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0020",
+      "type": "group",
+      "name": "Equation",
+      "aliases": [
+        "Equation"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0135",
+      "type": "group",
+      "name": "BackdoorDiplomacy",
+      "aliases": [
+        "BackdoorDiplomacy"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1033",
+      "type": "group",
+      "name": "Star Blizzard",
+      "aliases": [
+        "Star Blizzard",
+        "SEABORGIUM",
+        "Callisto Group",
+        "TA446",
+        "COLDRIVER"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0012",
+      "type": "group",
+      "name": "Darkhotel",
+      "aliases": [
+        "Darkhotel",
+        "DUBNIUM",
+        "Zigzag Hail"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0001",
+      "type": "group",
+      "name": "Axiom",
+      "aliases": [
+        "Axiom",
+        "Group 72"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1038",
+      "type": "group",
+      "name": "TA578",
+      "aliases": [
+        "TA578"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0009",
+      "type": "group",
+      "name": "Deep Panda",
+      "aliases": [
+        "Deep Panda",
+        "Shell Crew",
+        "WebMasters",
+        "KungFu Kittens",
+        "PinkPanther",
+        "Black Vine"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1003",
+      "type": "group",
+      "name": "Ember Bear",
+      "aliases": [
+        "Ember Bear",
+        "UNC2589",
+        "Bleeding Bear",
+        "DEV-0586",
+        "Cadet Blizzard",
+        "Frozenvista",
+        "UAC-0056"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0140",
+      "type": "group",
+      "name": "LazyScripter",
+      "aliases": [
+        "LazyScripter"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0112",
+      "type": "group",
+      "name": "Windshift",
+      "aliases": [
+        "Windshift",
+        "Bahamut"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0123",
+      "type": "group",
+      "name": "Volatile Cedar",
+      "aliases": [
+        "Volatile Cedar",
+        "Lebanese Cedar"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1022",
+      "type": "group",
+      "name": "ToddyCat",
+      "aliases": [
+        "ToddyCat"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0107",
+      "type": "group",
+      "name": "Whitefly",
+      "aliases": [
+        "Whitefly"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1014",
+      "type": "group",
+      "name": "LuminousMoth",
+      "aliases": [
+        "LuminousMoth"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1030",
+      "type": "group",
+      "name": "Agrius",
+      "aliases": [
+        "Agrius",
+        "Pink Sandstorm",
+        "AMERICIUM",
+        "Agonizing Serpens",
+        "BlackShadow"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1050",
+      "type": "group",
+      "name": "Water Galura",
+      "aliases": [
+        "Water Galura",
+        "GOLD FEATHER"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0007",
+      "type": "group",
+      "name": "APT28",
+      "aliases": [
+        "APT28",
+        "IRON TWILIGHT",
+        "SNAKEMACKEREL",
+        "Swallowtail",
+        "Group 74",
+        "Sednit",
+        "Sofacy",
+        "Pawn Storm",
+        "Fancy Bear",
+        "STRONTIUM",
+        "Tsar Team",
+        "Threat Group-4127",
+        "TG-4127",
+        "Forest Blizzard",
+        "FROZENLAKE",
+        "GruesomeLarch"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1026",
+      "type": "group",
+      "name": "Malteiro",
+      "aliases": [
+        "Malteiro"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1013",
+      "type": "group",
+      "name": "Metador",
+      "aliases": [
+        "Metador"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1044",
+      "type": "group",
+      "name": "APT42",
+      "aliases": [
+        "APT42"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1023",
+      "type": "group",
+      "name": "APT5",
+      "aliases": [
+        "APT5",
+        "Mulberry Typhoon",
+        "MANGANESE",
+        "BRONZE FLEETWOOD",
+        "Keyhole Panda",
+        "UNC2630"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0117",
+      "type": "group",
+      "name": "Fox Kitten",
+      "aliases": [
+        "Fox Kitten",
+        "UNC757",
+        "Parisite",
+        "Pioneer Kitten",
+        "RUBIDIUM",
+        "Lemon Sandstorm"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0048",
+      "type": "group",
+      "name": "RTM",
+      "aliases": [
+        "RTM"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0005",
+      "type": "group",
+      "name": "APT12",
+      "aliases": [
+        "APT12",
+        "IXESHE",
+        "DynCalc",
+        "Numbered Panda",
+        "DNSCALC"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0099",
+      "type": "group",
+      "name": "APT-C-36",
+      "aliases": [
+        "APT-C-36",
+        "Blind Eagle",
+        "TAG-144",
+        "AguilaCiega",
+        "APT-Q-98"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0029",
+      "type": "group",
+      "name": "Scarlet Mimic",
+      "aliases": [
+        "Scarlet Mimic"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0044",
+      "type": "group",
+      "name": "Winnti Group",
+      "aliases": [
+        "Winnti Group",
+        "Blackfly"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0131",
+      "type": "group",
+      "name": "Tonto Team",
+      "aliases": [
+        "Tonto Team",
+        "Earth Akhlut",
+        "BRONZE HUNTLEY",
+        "CactusPete",
+        "Karma Panda"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0115",
+      "type": "group",
+      "name": "GOLD SOUTHFIELD",
+      "aliases": [
+        "GOLD SOUTHFIELD",
+        "Pinchy Spider"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0032",
+      "type": "group",
+      "name": "Lazarus Group",
+      "aliases": [
+        "Lazarus Group",
+        "Labyrinth Chollima",
+        "HIDDEN COBRA",
+        "Guardians of Peace",
+        "ZINC",
+        "NICKEL ACADEMY",
+        "Diamond Sleet"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1032",
+      "type": "group",
+      "name": "INC Ransom",
+      "aliases": [
+        "INC Ransom",
+        "GOLD IONIC"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1006",
+      "type": "group",
+      "name": "Earth Lusca",
+      "aliases": [
+        "Earth Lusca",
+        "TAG-22",
+        "Charcoal Typhoon",
+        "CHROMIUM",
+        "ControlX"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0085",
+      "type": "group",
+      "name": "FIN4",
+      "aliases": [
+        "FIN4"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0091",
+      "type": "group",
+      "name": "Silence",
+      "aliases": [
+        "Silence",
+        "Whisper Spider"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0054",
+      "type": "group",
+      "name": "Sowbug",
+      "aliases": [
+        "Sowbug"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0028",
+      "type": "group",
+      "name": "Threat Group-1314",
+      "aliases": [
+        "Threat Group-1314",
+        "TG-1314"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0076",
+      "type": "group",
+      "name": "Thrip",
+      "aliases": [
+        "Thrip"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0023",
+      "type": "group",
+      "name": "APT16",
+      "aliases": [
+        "APT16"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1004",
+      "type": "group",
+      "name": "LAPSUS$",
+      "aliases": [
+        "LAPSUS$",
+        "DEV-0537",
+        "Strawberry Tempest"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0063",
+      "type": "group",
+      "name": "BlackOasis",
+      "aliases": [
+        "BlackOasis"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0080",
+      "type": "group",
+      "name": "Cobalt Group",
+      "aliases": [
+        "Cobalt Group",
+        "GOLD KINGSWOOD",
+        "Cobalt Gang",
+        "Cobalt Spider"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0052",
+      "type": "group",
+      "name": "CopyKittens",
+      "aliases": [
+        "CopyKittens"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0102",
+      "type": "group",
+      "name": "Wizard Spider",
+      "aliases": [
+        "Wizard Spider",
+        "UNC1878",
+        "TEMP.MixMaster",
+        "Grim Spider",
+        "FIN12",
+        "GOLD BLACKBURN",
+        "ITG23",
+        "Periwinkle Tempest",
+        "DEV-0193",
+        "Pistachio Tempest",
+        "DEV-0237"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0021",
+      "type": "group",
+      "name": "Molerats",
+      "aliases": [
+        "Molerats",
+        "Operation Molerats",
+        "Gaza Cybergang"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1047",
+      "type": "group",
+      "name": "Velvet Ant",
+      "aliases": [
+        "Velvet Ant"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0134",
+      "type": "group",
+      "name": "Transparent Tribe",
+      "aliases": [
+        "Transparent Tribe",
+        "COPPER FIELDSTONE",
+        "APT36",
+        "Mythic Leopard",
+        "ProjectM"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0136",
+      "type": "group",
+      "name": "IndigoZebra",
+      "aliases": [
+        "IndigoZebra"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1036",
+      "type": "group",
+      "name": "Moonstone Sleet",
+      "aliases": [
+        "Moonstone Sleet",
+        "Storm-1789"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0100",
+      "type": "group",
+      "name": "Inception",
+      "aliases": [
+        "Inception",
+        "Inception Framework",
+        "Cloud Atlas"
       ],
       "description": ""
     },
@@ -5910,238 +6718,21 @@
       "description": ""
     },
     {
-      "id": "G0028",
+      "id": "G1040",
       "type": "group",
-      "name": "Threat Group-1314",
+      "name": "Play",
       "aliases": [
-        "Threat Group-1314",
-        "TG-1314"
+        "Play"
       ],
       "description": ""
     },
     {
-      "id": "G0096",
+      "id": "G0056",
       "type": "group",
-      "name": "APT41",
+      "name": "PROMETHIUM",
       "aliases": [
-        "APT41",
-        "Wicked Panda",
-        "Brass Typhoon",
-        "BARIUM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1032",
-      "type": "group",
-      "name": "INC Ransom",
-      "aliases": [
-        "INC Ransom",
-        "GOLD IONIC"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1016",
-      "type": "group",
-      "name": "FIN13",
-      "aliases": [
-        "FIN13",
-        "Elephant Beetle"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0043",
-      "type": "group",
-      "name": "Group5",
-      "aliases": [
-        "Group5"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0068",
-      "type": "group",
-      "name": "PLATINUM",
-      "aliases": [
-        "PLATINUM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0093",
-      "type": "group",
-      "name": "GALLIUM",
-      "aliases": [
-        "GALLIUM",
-        "Granite Typhoon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0051",
-      "type": "group",
-      "name": "FIN10",
-      "aliases": [
-        "FIN10"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0044",
-      "type": "group",
-      "name": "Winnti Group",
-      "aliases": [
-        "Winnti Group",
-        "Blackfly"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0061",
-      "type": "group",
-      "name": "FIN8",
-      "aliases": [
-        "FIN8",
-        "Syssphinx"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0106",
-      "type": "group",
-      "name": "Rocke",
-      "aliases": [
-        "Rocke"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1042",
-      "type": "group",
-      "name": "RedEcho",
-      "aliases": [
-        "RedEcho"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1031",
-      "type": "group",
-      "name": "Saint Bear",
-      "aliases": [
-        "Saint Bear",
-        "Storm-0587",
-        "TA471",
-        "UAC-0056",
-        "Lorec53"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1015",
-      "type": "group",
-      "name": "Scattered Spider",
-      "aliases": [
-        "Scattered Spider",
-        "Roasted 0ktapus",
-        "Octo Tempest",
-        "Storm-0875",
-        "UNC3944"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1012",
-      "type": "group",
-      "name": "CURIUM",
-      "aliases": [
-        "CURIUM",
-        "Crimson Sandstorm",
-        "TA456",
-        "Tortoise Shell",
-        "Yellow Liderc"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0124",
-      "type": "group",
-      "name": "Windigo",
-      "aliases": [
-        "Windigo"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0108",
-      "type": "group",
-      "name": "Blue Mockingbird",
-      "aliases": [
-        "Blue Mockingbird"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1039",
-      "type": "group",
-      "name": "RedCurl",
-      "aliases": [
-        "RedCurl"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0085",
-      "type": "group",
-      "name": "FIN4",
-      "aliases": [
-        "FIN4"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1052",
-      "type": "group",
-      "name": "Contagious Interview",
-      "aliases": [
-        "Contagious Interview",
-        "DeceptiveDevelopment",
-        "Gwisin Gang",
-        "Tenacious Pungsan",
-        "DEV#POPPER",
-        "PurpleBravo",
-        "TAG-121"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0078",
-      "type": "group",
-      "name": "Gorgon Group",
-      "aliases": [
-        "Gorgon Group"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0121",
-      "type": "group",
-      "name": "Sidewinder",
-      "aliases": [
-        "Sidewinder",
-        "T-APT-04",
-        "Rattlesnake"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0126",
-      "type": "group",
-      "name": "Higaisa",
-      "aliases": [
-        "Higaisa"
+        "PROMETHIUM",
+        "StrongPity"
       ],
       "description": ""
     },
@@ -6155,32 +6746,93 @@
       "description": ""
     },
     {
-      "id": "G0112",
+      "id": "G1001",
       "type": "group",
-      "name": "Windshift",
+      "name": "HEXANE",
       "aliases": [
-        "Windshift",
-        "Bahamut"
+        "HEXANE",
+        "Lyceum",
+        "Siamesekitten",
+        "Spirlin"
       ],
       "description": ""
     },
     {
-      "id": "G0142",
+      "id": "G0017",
       "type": "group",
-      "name": "Confucius",
+      "name": "DragonOK",
       "aliases": [
-        "Confucius",
-        "Confucius APT"
+        "DragonOK"
       ],
       "description": ""
     },
     {
-      "id": "G1043",
+      "id": "G1034",
       "type": "group",
-      "name": "BlackByte",
+      "name": "Daggerfly",
       "aliases": [
-        "BlackByte",
-        "Hecamede"
+        "Daggerfly",
+        "Evasive Panda",
+        "BRONZE HIGHLAND"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0075",
+      "type": "group",
+      "name": "Rancor",
+      "aliases": [
+        "Rancor"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0090",
+      "type": "group",
+      "name": "WIRTE",
+      "aliases": [
+        "WIRTE",
+        "Ashen Lepus"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0068",
+      "type": "group",
+      "name": "PLATINUM",
+      "aliases": [
+        "PLATINUM"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0059",
+      "type": "group",
+      "name": "Magic Hound",
+      "aliases": [
+        "Magic Hound",
+        "TA453",
+        "COBALT ILLUSION",
+        "Charming Kitten",
+        "ITG18",
+        "Phosphorus",
+        "Newscaster",
+        "APT35",
+        "Mint Sandstorm"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G0130",
+      "type": "group",
+      "name": "Ajax Security Team",
+      "aliases": [
+        "Ajax Security Team",
+        "Operation Woolen-Goldfish",
+        "AjaxTM",
+        "Rocket Kitten",
+        "Flying Kitten",
+        "Operation Saffron Rose"
       ],
       "description": ""
     },
@@ -6202,116 +6854,65 @@
       "description": ""
     },
     {
-      "id": "G1045",
+      "id": "G0064",
       "type": "group",
-      "name": "Salt Typhoon",
+      "name": "APT33",
       "aliases": [
-        "Salt Typhoon"
+        "APT33",
+        "HOLMIUM",
+        "Elfin",
+        "Peach Sandstorm"
       ],
       "description": ""
     },
     {
-      "id": "G0131",
+      "id": "G0051",
       "type": "group",
-      "name": "Tonto Team",
+      "name": "FIN10",
       "aliases": [
-        "Tonto Team",
-        "Earth Akhlut",
-        "BRONZE HUNTLEY",
-        "CactusPete",
-        "Karma Panda"
+        "FIN10"
       ],
       "description": ""
     },
     {
-      "id": "G0047",
+      "id": "G0061",
       "type": "group",
-      "name": "Gamaredon Group",
+      "name": "FIN8",
       "aliases": [
-        "Gamaredon Group",
-        "IRON TILDEN",
-        "Primitive Bear",
-        "ACTINIUM",
-        "Armageddon",
-        "Shuckworm",
-        "DEV-0157",
-        "Aqua Blizzard",
-        "NastyShrew"
+        "FIN8",
+        "Syssphinx"
       ],
       "description": ""
     },
     {
-      "id": "G1030",
+      "id": "G1016",
       "type": "group",
-      "name": "Agrius",
+      "name": "FIN13",
       "aliases": [
-        "Agrius",
-        "Pink Sandstorm",
-        "AMERICIUM",
-        "Agonizing Serpens",
-        "BlackShadow"
+        "FIN13",
+        "Elephant Beetle"
       ],
       "description": ""
     },
     {
-      "id": "G1041",
+      "id": "G0073",
       "type": "group",
-      "name": "Sea Turtle",
+      "name": "APT19",
       "aliases": [
-        "Sea Turtle",
-        "Teal Kurma",
-        "Marbled Dust",
-        "Cosmic Wolf",
-        "SILICON"
+        "APT19",
+        "Codoso",
+        "C0d0so0",
+        "Codoso Team",
+        "Sunshop Group"
       ],
       "description": ""
     },
     {
-      "id": "G0075",
+      "id": "G0011",
       "type": "group",
-      "name": "Rancor",
+      "name": "PittyTiger",
       "aliases": [
-        "Rancor"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1036",
-      "type": "group",
-      "name": "Moonstone Sleet",
-      "aliases": [
-        "Moonstone Sleet",
-        "Storm-1789"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0127",
-      "type": "group",
-      "name": "TA551",
-      "aliases": [
-        "TA551",
-        "GOLD CABIN",
-        "Shathak"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0001",
-      "type": "group",
-      "name": "Axiom",
-      "aliases": [
-        "Axiom",
-        "Group 72"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0070",
-      "type": "group",
-      "name": "Dark Caracal",
-      "aliases": [
-        "Dark Caracal"
+        "PittyTiger"
       ],
       "description": ""
     },
@@ -6326,540 +6927,50 @@
       "description": ""
     },
     {
-      "id": "G0005",
+      "id": "G1056",
       "type": "group",
-      "name": "APT12",
+      "name": "TeamPCP",
       "aliases": [
-        "APT12",
-        "IXESHE",
-        "DynCalc",
-        "Numbered Panda",
-        "DNSCALC"
+        "TeamPCP",
+        "PCPCat",
+        "ShellForce",
+        "DeadCatx3",
+        "SHADOW-WATER-058",
+        "UNC6780"
       ],
       "description": ""
     },
     {
-      "id": "G0022",
+      "id": "G1057",
       "type": "group",
-      "name": "APT3",
+      "name": "ShinyHunters",
       "aliases": [
-        "APT3",
-        "Gothic Panda",
-        "Pirpi",
-        "UPS Team",
-        "Buckeye",
-        "Threat Group-0110",
-        "TG-0110"
+        "ShinyHunters",
+        "UNC6240",
+        "Bling Libra"
       ],
       "description": ""
     },
     {
-      "id": "G0024",
+      "id": "G1058",
       "type": "group",
-      "name": "Putter Panda",
+      "name": "The Gentlemen",
       "aliases": [
-        "Putter Panda",
-        "APT2",
-        "MSUpdater"
+        "The Gentlemen",
+        "Storm-2697",
+        "GOLD SHERWOOD"
       ],
       "description": ""
     },
     {
-      "id": "G1013",
+      "id": "G1059",
       "type": "group",
-      "name": "Metador",
+      "name": "NIMBUS MANTICORE",
       "aliases": [
-        "Metador"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0062",
-      "type": "group",
-      "name": "TA459",
-      "aliases": [
-        "TA459"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0128",
-      "type": "group",
-      "name": "ZIRCONIUM",
-      "aliases": [
-        "ZIRCONIUM",
-        "APT31",
-        "Violet Typhoon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0006",
-      "type": "group",
-      "name": "APT1",
-      "aliases": [
-        "APT1",
-        "Comment Crew",
-        "Comment Group",
-        "Comment Panda"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0019",
-      "type": "group",
-      "name": "Naikon",
-      "aliases": [
-        "Naikon"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0054",
-      "type": "group",
-      "name": "Sowbug",
-      "aliases": [
-        "Sowbug"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0103",
-      "type": "group",
-      "name": "Mofang",
-      "aliases": [
-        "Mofang"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0095",
-      "type": "group",
-      "name": "Machete",
-      "aliases": [
-        "Machete",
-        "APT-C-43",
-        "El Machete"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0053",
-      "type": "group",
-      "name": "FIN5",
-      "aliases": [
-        "FIN5"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1035",
-      "type": "group",
-      "name": "Winter Vivern",
-      "aliases": [
-        "Winter Vivern",
-        "TA473",
-        "UAC-0114"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1008",
-      "type": "group",
-      "name": "SideCopy",
-      "aliases": [
-        "SideCopy"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0064",
-      "type": "group",
-      "name": "APT33",
-      "aliases": [
-        "APT33",
-        "HOLMIUM",
-        "Elfin",
-        "Peach Sandstorm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0030",
-      "type": "group",
-      "name": "Lotus Blossom",
-      "aliases": [
-        "Lotus Blossom",
-        "DRAGONFISH",
-        "Spring Dragon",
-        "RADIUM",
-        "Raspberry Typhoon",
-        "Bilbug",
-        "Thrip"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0115",
-      "type": "group",
-      "name": "GOLD SOUTHFIELD",
-      "aliases": [
-        "GOLD SOUTHFIELD",
-        "Pinchy Spider"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0123",
-      "type": "group",
-      "name": "Volatile Cedar",
-      "aliases": [
-        "Volatile Cedar",
-        "Lebanese Cedar"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0120",
-      "type": "group",
-      "name": "Evilnum",
-      "aliases": [
-        "Evilnum"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0003",
-      "type": "group",
-      "name": "Cleaver",
-      "aliases": [
-        "Cleaver",
-        "Threat Group 2889",
-        "TG-2889"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0088",
-      "type": "group",
-      "name": "TEMP.Veles",
-      "aliases": [
-        "TEMP.Veles",
-        "XENOTIME"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0079",
-      "type": "group",
-      "name": "DarkHydrus",
-      "aliases": [
-        "DarkHydrus"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0107",
-      "type": "group",
-      "name": "Whitefly",
-      "aliases": [
-        "Whitefly"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0122",
-      "type": "group",
-      "name": "Silent Librarian",
-      "aliases": [
-        "Silent Librarian",
-        "TA407",
-        "COBALT DICKENS"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0026",
-      "type": "group",
-      "name": "APT18",
-      "aliases": [
-        "APT18",
-        "TG-0416",
-        "Dynamite Panda",
-        "Threat Group-0416"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0008",
-      "type": "group",
-      "name": "Carbanak",
-      "aliases": [
-        "Carbanak",
-        "Anunak"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0071",
-      "type": "group",
-      "name": "Orangeworm",
-      "aliases": [
-        "Orangeworm"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0009",
-      "type": "group",
-      "name": "Deep Panda",
-      "aliases": [
-        "Deep Panda",
-        "Shell Crew",
-        "WebMasters",
-        "KungFu Kittens",
-        "PinkPanther",
-        "Black Vine"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0089",
-      "type": "group",
-      "name": "The White Company",
-      "aliases": [
-        "The White Company"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0033",
-      "type": "group",
-      "name": "Poseidon Group",
-      "aliases": [
-        "Poseidon Group"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0140",
-      "type": "group",
-      "name": "LazyScripter",
-      "aliases": [
-        "LazyScripter"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0084",
-      "type": "group",
-      "name": "Gallmaker",
-      "aliases": [
-        "Gallmaker"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1019",
-      "type": "group",
-      "name": "MoustachedBouncer",
-      "aliases": [
-        "MoustachedBouncer"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0052",
-      "type": "group",
-      "name": "CopyKittens",
-      "aliases": [
-        "CopyKittens"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0076",
-      "type": "group",
-      "name": "Thrip",
-      "aliases": [
-        "Thrip"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0056",
-      "type": "group",
-      "name": "PROMETHIUM",
-      "aliases": [
-        "PROMETHIUM",
-        "StrongPity"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0036",
-      "type": "group",
-      "name": "GCMAN",
-      "aliases": [
-        "GCMAN"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0137",
-      "type": "group",
-      "name": "Ferocious Kitten",
-      "aliases": [
-        "Ferocious Kitten"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0011",
-      "type": "group",
-      "name": "PittyTiger",
-      "aliases": [
-        "PittyTiger"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0025",
-      "type": "group",
-      "name": "APT17",
-      "aliases": [
-        "APT17",
-        "Deputy Dog"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1050",
-      "type": "group",
-      "name": "Water Galura",
-      "aliases": [
-        "Water Galura",
-        "GOLD FEATHER"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0063",
-      "type": "group",
-      "name": "BlackOasis",
-      "aliases": [
-        "BlackOasis"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0136",
-      "type": "group",
-      "name": "IndigoZebra",
-      "aliases": [
-        "IndigoZebra"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0083",
-      "type": "group",
-      "name": "SilverTerrier",
-      "aliases": [
-        "SilverTerrier"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0041",
-      "type": "group",
-      "name": "Strider",
-      "aliases": [
-        "Strider",
-        "ProjectSauron"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1049",
-      "type": "group",
-      "name": "AppleJeus",
-      "aliases": [
-        "AppleJeus",
-        "Gleaming Pisces",
-        "Citrine Sleet",
-        "UNC1720",
-        "UNC4736"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0029",
-      "type": "group",
-      "name": "Scarlet Mimic",
-      "aliases": [
-        "Scarlet Mimic"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1038",
-      "type": "group",
-      "name": "TA578",
-      "aliases": [
-        "TA578"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0023",
-      "type": "group",
-      "name": "APT16",
-      "aliases": [
-        "APT16"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0002",
-      "type": "group",
-      "name": "Moafee",
-      "aliases": [
-        "Moafee"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0055",
-      "type": "group",
-      "name": "NEODYMIUM",
-      "aliases": [
-        "NEODYMIUM"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G0017",
-      "type": "group",
-      "name": "DragonOK",
-      "aliases": [
-        "DragonOK"
-      ],
-      "description": ""
-    },
-    {
-      "id": "G1028",
-      "type": "group",
-      "name": "APT-C-23",
-      "aliases": [
-        "APT-C-23",
-        "Mantis",
-        "Arid Viper",
-        "Desert Falcon",
-        "TAG-63",
-        "Grey Karkadann",
-        "Big Bang APT",
-        "Two-tailed Scorpion"
+        "NIMBUS MANTICORE",
+        "UNC1549",
+        "TA455",
+        "COBALT SMOKEY"
       ],
       "description": ""
     },
@@ -12607,6 +12718,153 @@
       "id": "S0029",
       "type": "software",
       "name": "PsExec",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9041",
+      "type": "software",
+      "name": "TeamPCP Cloud Stealer",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9043",
+      "type": "software",
+      "name": "Mini Shai-Hulud",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9042",
+      "type": "software",
+      "name": "CanisterWorm",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9044",
+      "type": "software",
+      "name": "Kali365",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9062",
+      "type": "software",
+      "name": "MiniBrowse",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9052",
+      "type": "software",
+      "name": "MiniFast",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9053",
+      "type": "software",
+      "name": "MiniJunk",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9064",
+      "type": "software",
+      "name": "TRUSTTRAP",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9059",
+      "type": "software",
+      "name": "MiniBike",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9061",
+      "type": "software",
+      "name": "LIGHTRAIL",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9057",
+      "type": "software",
+      "name": "CRASHPAD",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9063",
+      "type": "software",
+      "name": "DEEPROOT",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9060",
+      "type": "software",
+      "name": "MiniBus",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9058",
+      "type": "software",
+      "name": "SIGHTGRAB",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9065",
+      "type": "software",
+      "name": "DCSYNCER.SLICK",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9066",
+      "type": "software",
+      "name": "POLLBLEND",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9067",
+      "type": "software",
+      "name": "TWOSTROKE",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9051",
+      "type": "software",
+      "name": "The Gentlemen Ransomware",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9045",
+      "type": "software",
+      "name": "BACKUPOSINT v9.0 APEX PREDATOR",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9050",
+      "type": "software",
+      "name": "Vidar",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9046",
+      "type": "software",
+      "name": "IOControl",
       "aliases": [],
       "description": ""
     }

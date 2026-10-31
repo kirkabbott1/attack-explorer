@@ -1,9 +1,20 @@
 name: Refresh ATT&CK Data
 
+# Keeps the explorer on the current ATT&CK release without anyone watching it.
+#
+# It used to open a PR monthly and wait for a human to merge it. Two things went
+# wrong with that: nobody merged, and GitHub switches off scheduled workflows in
+# a public repo after 60 days with no commits, which happened here in 2026 and
+# left the explorer a release behind. So now:
+#   - the refreshed data is checked by the same type-check, tests and build CI
+#     runs, and pushed to main (which Vercel deploys) only if all three pass;
+#   - it runs weekly, and if main has had no commit for 50 days it pushes an
+#     empty keepalive commit, so the schedule can never go 60 days idle.
+
 on:
   schedule:
-    # First day of every month at 06:00 UTC
-    - cron: '0 6 1 * *'
+    # Mondays at 06:00 UTC
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 jobs:
@@ -11,13 +22,12 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pull-requests: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies
@@ -30,26 +40,40 @@ jobs:
         id: changes
         run: |
           if git diff --quiet public/data/; then
-            echo "changed=false" >> $GITHUB_OUTPUT
-            echo "No data changes; nothing to PR."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes."
           else
-            echo "changed=true" >> $GITHUB_OUTPUT
-            VERSION=$(node -p "require('./public/data/attack-graph.json').version")
-            echo "version=$VERSION" >> $GITHUB_OUTPUT
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "version=$(node -p "require('./public/data/attack-graph.json').version")" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Open PR with refreshed data
+      # A failure in any of these stops the job before the push, so a release
+      # that breaks the explorer never deploys; the failed run is the alert.
+      - name: Verify the refreshed data
         if: steps.changes.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v6
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          commit-message: "chore: refresh ATT&CK data to v${{ steps.changes.outputs.version }}"
-          title: "chore: refresh ATT&CK data to v${{ steps.changes.outputs.version }}"
-          body: |
-            Automated monthly refresh of the MITRE ATT&CK data snapshot used by the explorer.
+        run: |
+          npm run type-check
+          npm test
+          npm run build
 
-            New version: **v${{ steps.changes.outputs.version }}**
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          git commit -m "chore: refresh ATT&CK data to v${{ steps.changes.outputs.version }}"
+          git push
 
-            Review the diff to confirm no breaking shape changes, then merge to deploy.
-          branch: chore/refresh-attack-data
-          delete-branch: true
+      - name: Keep the schedule alive
+        if: steps.changes.outputs.changed != 'true'
+        run: |
+          last=$(git log -1 --format=%ct)
+          idle_days=$(( ($(date +%s) - last) / 86400 ))
+          echo "Last commit ${idle_days} days ago."
+          if [ "$idle_days" -ge 50 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "chore: keep the scheduled ATT&CK refresh alive"
+            git push
+          fi
