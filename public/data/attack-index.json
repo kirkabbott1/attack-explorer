@@ -6202,6 +6202,20 @@
       "description": ""
     },
     {
+      "id": "G1027",
+      "type": "group",
+      "name": "CyberAv3ngers",
+      "aliases": [
+        "CyberAv3ngers",
+        "Soldiers of Solomon",
+        "HYDRO KITTEN",
+        "UNC5691",
+        "Storm-0784",
+        "TGR-STA-1128"
+      ],
+      "description": ""
+    },
+    {
       "id": "G0001",
       "type": "group",
       "name": "Axiom",
@@ -6971,6 +6985,15 @@
         "UNC1549",
         "TA455",
         "COBALT SMOKEY"
+      ],
+      "description": ""
+    },
+    {
+      "id": "G1060",
+      "type": "group",
+      "name": "VAPOR PANDA",
+      "aliases": [
+        "VAPOR PANDA"
       ],
       "description": ""
     },
@@ -12865,6 +12888,13 @@
       "id": "S9046",
       "type": "software",
       "name": "IOControl",
+      "aliases": [],
+      "description": ""
+    },
+    {
+      "id": "S9069",
+      "type": "software",
+      "name": "ARTEX",
       "aliases": [],
       "description": ""
     }
